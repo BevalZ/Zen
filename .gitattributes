@@ -1,0 +1,9 @@
+# 统一行尾为 LF（项目将迁移到 Linux 开发）
+* text=auto eol=lf
+
+# 二进制文件不转换
+*.png binary
+*.jpg binary
+*.ico binary
+*.woff binary
+*.woff2 binary

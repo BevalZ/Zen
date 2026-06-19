@@ -1,0 +1,129 @@
+[
+  {
+    "id": "stoic-seneca-letters-001",
+    "school": "斯多葛", "source": "《道德书简》", "author": "塞涅卡", "translator": "（译者待核定）",
+    "original": "我们受苦，常常更多在想象之中，而非在现实之中。",
+    "paraphrase": "让我们煎熬的，往往是头脑里预演的灾难，而不是真正发生的事。",
+    "themes": ["恐惧", "接纳", "苦难"], "life_situations": ["对未来焦虑", "灾难化想象", "事还没发生就怕"],
+    "emotions": ["焦虑", "恐惧"], "mode_fit": ["沉静之镜", "棒喝之师"],
+    "sensitivity": "low", "verified_by": "Epistulae Morales；中译待核定权威版本"
+  },
+  {
+    "id": "stoic-epictetus-ench08-001",
+    "school": "斯多葛", "source": "《爱比克泰德手册·第八章》", "author": "爱比克泰德", "translator": "（译者待核定）",
+    "original": "不要要求事情如你所愿地发生，而要愿意事情如其所是地发生，你便会安宁。",
+    "paraphrase": "别强求世界按你的意愿运转，试着接纳事情本来的样子，内心自然会平静。",
+    "themes": ["接纳", "顺应", "自由"], "life_situations": ["事与愿违", "抗拒现实", "求而不得"],
+    "emotions": ["愤怒", "不甘", "焦虑"], "mode_fit": ["沉静之镜"],
+    "sensitivity": "low", "verified_by": "Enchiridion §8；中译待核定权威版本"
+  },
+  {
+    "id": "exist-camus-sisyphus-001",
+    "school": "存在主义", "source": "《西西弗神话》", "author": "加缪", "translator": "（译者待核定）",
+    "original": "应当认为，西西弗是幸福的。",
+    "paraphrase": "即使命运是一次次推石上山、又看它滚落的徒劳，人仍可在这清醒的反抗与承担中，找到属于自己的幸福。",
+    "themes": ["意义", "虚无", "责任", "苦难"], "life_situations": ["重复而无意义的日子", "看不到尽头", "努力却徒劳"],
+    "emotions": ["空虚", "倦怠", "迷茫"], "mode_fit": ["沉静之镜", "棒喝之师"],
+    "sensitivity": "mid", "verified_by": "Le Mythe de Sisyphe 结句；中译待核定权威版本"
+  },
+  {
+    "id": "exist-camus-suicide-001",
+    "school": "存在主义", "source": "《西西弗神话》", "author": "加缪", "translator": "（译者待核定）",
+    "original": "真正严肃的哲学问题只有一个，那就是判断人生是否值得活。",
+    "paraphrase": "加缪以此发问：在看似荒诞的世界里，人该如何回答‘活着是否值得’——他最终的答案是‘反抗、活下去’。",
+    "themes": ["意义", "生死", "虚无"], "life_situations": ["质疑活着的意义"],
+    "emotions": ["空虚", "迷茫"], "mode_fit": ["棒喝之师"],
+    "sensitivity": "high", "verified_by": "Le Mythe de Sisyphe 开篇；⚠️ high敏感，默认下线(enabled=false)，危机语境绝不出",
+    "enabled": false
+  },
+  {
+    "id": "exist-nietzsche-why-001",
+    "school": "存在主义", "source": "《偶像的黄昏》", "author": "尼采", "translator": "（译者待核定）",
+    "original": "一个人知道自己为什么而活，就能忍受几乎任何一种生活。",
+    "paraphrase": "只要心里有一个足够分量的‘为什么’，几乎任何艰难的‘怎么活’都能扛过去。",
+    "themes": ["意义", "苦难", "责任"], "life_situations": ["撑不住的疲惫", "找不到动力", "熬日子"],
+    "emotions": ["倦怠", "空虚", "迷茫"], "mode_fit": ["棒喝之师", "沉静之镜"],
+    "sensitivity": "mid", "verified_by": "Götzen-Dämmerung 箴言；中译待核定权威版本"
+  },
+  {
+    "id": "exist-nietzsche-abyss-001",
+    "school": "存在主义", "source": "《善恶的彼岸》", "author": "尼采", "translator": "（译者待核定）",
+    "original": "当你凝视深渊时，深渊也在凝视着你。",
+    "paraphrase": "当你长久与黑暗、仇恨或痛苦对峙，要小心自己也被它悄悄改变、同化。",
+    "themes": ["自我", "苦难", "恐惧"], "life_situations": ["陷在负面情绪里", "与人长期对抗", "被恨意吞噬"],
+    "emotions": ["愤怒", "恐惧"], "mode_fit": ["沉静之镜", "棒喝之师"],
+    "sensitivity": "mid", "verified_by": "Jenseits von Gut und Böse §146；中译待核定权威版本"
+  },
+  {
+    "id": "exist-nietzsche-become-001",
+    "school": "存在主义", "source": "《查拉图斯特拉如是说》", "author": "尼采", "translator": "（译者待核定）",
+    "original": "人是一根系在动物与超人之间的绳索——一根悬于深渊之上的绳索。",
+    "paraphrase": "人不是终点而是过渡：可贵之处在于他是一座桥，是不断自我超越的过程，而非停留。",
+    "themes": ["自我", "意义", "责任"], "life_situations": ["自我怀疑", "想改变又怕", "卡在原地"],
+    "emotions": ["迷茫", "不甘"], "mode_fit": ["棒喝之师"],
+    "sensitivity": "mid", "verified_by": "Also sprach Zarathustra 序言；中译待核定权威版本"
+  },
+  {
+    "id": "exist-sartre-freedom-001",
+    "school": "存在主义", "source": "《存在与虚无》", "author": "萨特", "translator": "（译者待核定）",
+    "original": "人是被判定为自由的。",
+    "paraphrase": "人没有现成的本质可依靠，注定要靠每一次自由选择来定义自己——这份自由既是权利，也是无可推卸的重担。",
+    "themes": ["自由", "选择", "责任"], "life_situations": ["逃避选择", "怪别人怪环境", "不敢负责"],
+    "emotions": ["焦虑", "恐惧"], "mode_fit": ["棒喝之师", "沉静之镜"],
+    "sensitivity": "mid", "verified_by": "L'Être et le Néant；中译待核定权威版本"
+  },
+  {
+    "id": "exist-sartre-define-001",
+    "school": "存在主义", "source": "《存在主义是一种人道主义》", "author": "萨特", "translator": "（译者待核定）",
+    "original": "人除了自己塑造的之外，什么也不是。",
+    "paraphrase": "你不是由出身或标签决定的，你是你一切行动的总和——你做了什么，你才是什么。",
+    "themes": ["自我", "责任", "自由", "意义"], "life_situations": ["自我定义困惑", "被标签困住", "觉得自己一事无成"],
+    "emotions": ["迷茫", "羞耻", "不甘"], "mode_fit": ["棒喝之师"],
+    "sensitivity": "mid", "verified_by": "L'existentialisme est un humanisme；中译待核定权威版本"
+  },
+  {
+    "id": "exist-kierkegaard-anxiety-001",
+    "school": "存在主义", "source": "《恐惧的概念》", "author": "克尔凯郭尔", "translator": "（译者待核定）",
+    "original": "焦虑是自由的眩晕。",
+    "paraphrase": "焦虑常常源于‘我本可以选择’的自由本身——面对无限可能，人会感到一种眩晕般的不安。",
+    "themes": ["自由", "选择", "恐惧"], "life_situations": ["面对选择心慌", "可能性太多反而瘫痪", "对未来发慌"],
+    "emotions": ["焦虑", "恐惧"], "mode_fit": ["沉静之镜", "慰藉之茶"],
+    "sensitivity": "mid", "verified_by": "Begrebet Angest；中译待核定权威版本"
+  },
+  {
+    "id": "zhuangzi-yangsheng-001",
+    "school": "道家", "source": "《庄子·养生主》", "author": "庄子", "translator": null,
+    "original": "吾生也有涯，而知也无涯。以有涯随无涯，殆已。",
+    "paraphrase": "人的生命有限，而知识、欲求无穷；用有限去追逐无穷，只会让自己疲惫不堪。",
+    "themes": ["知足", "时间", "欲望"], "life_situations": ["学不完做不完", "信息焦虑", "贪多求全"],
+    "emotions": ["焦虑", "倦怠"], "mode_fit": ["沉静之镜", "棒喝之师"],
+    "sensitivity": "low", "verified_by": "《庄子·养生主》通行本"
+  },
+  {
+    "id": "laozi-ch63-001",
+    "school": "道家", "source": "《道德经·第六十三章》", "author": "老子", "translator": null,
+    "original": "天下难事，必作于易；天下大事，必作于细。",
+    "paraphrase": "天下的难事都从容易处做起，大事都从细微处着手——别被‘很难’吓住，先做眼前最小的一步。",
+    "themes": ["责任", "当下", "执着与放下"], "life_situations": ["被大目标压垮", "拖延", "不知从何下手"],
+    "emotions": ["焦虑", "无力感"], "mode_fit": ["慰藉之茶", "沉静之镜"],
+    "sensitivity": "low", "verified_by": "《道德经》王弼本"
+  },
+  {
+    "id": "confucius-lunyu-zihan-001",
+    "school": "道家", "source": "《论语·子罕》", "author": "孔子", "translator": null,
+    "original": "逝者如斯夫，不舍昼夜。",
+    "paraphrase": "时光就像这奔流的河水，日夜不停地逝去。（注：儒家经典，作流逝与珍惜当下之喻）",
+    "themes": ["时间", "无常", "当下"], "life_situations": ["感慨时间流逝", "怀念过去", "蹉跎之叹"],
+    "emotions": ["悲伤", "迷茫"], "mode_fit": ["沉静之镜", "慰藉之茶"],
+    "sensitivity": "low", "verified_by": "《论语·子罕》通行本（注：归类暂置东方，二期可单列儒家）"
+  },
+  {
+    "id": "zen-mind-moon-001",
+    "school": "禅宗", "source": "《景德传灯录》", "author": "禅宗公案", "translator": null,
+    "original": "千江有水千江月，万里无云万里天。",
+    "paraphrase": "千条江里映出千个月亮，月却只有一个；心若澄澈无云，便处处是朗朗晴天。心境如何，世界便如何显现。",
+    "themes": ["当下", "自我", "接纳"], "life_situations": ["心境影响处境", "想要内心澄澈", "被情绪遮蔽"],
+    "emotions": ["焦虑", "平静"], "mode_fit": ["沉静之镜", "慰藉之茶"],
+    "sensitivity": "low", "verified_by": "《景德传灯录》系传偈（流传句，建议核定具体出处）"
+  }
+]

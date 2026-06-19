@@ -1,0 +1,74 @@
+[
+  {
+    "id": "zen-pingchangxin-001",
+    "school": "禅宗", "source": "《无门关·第十九则》", "author": "南泉普愿", "translator": null,
+    "original": "平常心是道。",
+    "paraphrase": "不刻意造作、不向外驰求，当下这颗如常的心，就是道本身。",
+    "themes": ["当下", "接纳", "顺应"], "life_situations": ["把生活想得太复杂", "总在追求特别", "焦虑于意义"],
+    "emotions": ["焦虑", "迷茫"], "mode_fit": ["沉静之镜", "慰藉之茶"],
+    "sensitivity": "low", "verified_by": "《无门关》通行本"
+  },
+  {
+    "id": "zen-chichaqu-001",
+    "school": "禅宗", "source": "《五灯会元·赵州章》", "author": "赵州从谂", "translator": null,
+    "original": "吃茶去。",
+    "paraphrase": "无论你来过没来过、懂与不懂，赵州都只说一句：去吃茶吧。道不在玄远处，就在眼前最平常的一口茶里。",
+    "themes": ["当下", "知足"], "life_situations": ["想太多停不下", "等一个答案", "焦虑未来"],
+    "emotions": ["焦虑", "迷茫"], "mode_fit": ["沉静之镜", "棒喝之师"],
+    "sensitivity": "low", "verified_by": "《五灯会元》卷四"
+  },
+  {
+    "id": "zen-fangxia-001",
+    "school": "禅宗", "source": "《五灯会元·严阳尊者章》", "author": "赵州从谂", "translator": null,
+    "original": "放下著。",
+    "paraphrase": "当你说自己一物不带、空无所有时，那份‘我已放下’的执念，也一并放下吧。",
+    "themes": ["执着与放下", "虚无"], "life_situations": ["放不下", "执着于结果", "想通了又放不下"],
+    "emotions": ["焦虑", "不甘"], "mode_fit": ["棒喝之师"],
+    "sensitivity": "low", "verified_by": "《五灯会元》卷四"
+  },
+  {
+    "id": "stoic-epictetus-ench05-001",
+    "school": "斯多葛", "source": "《爱比克泰德手册·第五章》", "author": "爱比克泰德", "translator": "（译者待核定）",
+    "original": "扰乱人的不是事物本身，而是人对事物的看法。",
+    "paraphrase": "真正让你痛苦的，往往不是发生的事，而是你对这件事的判断和解释。",
+    "themes": ["接纳", "自我", "苦难"], "life_situations": ["被一件事困扰", "越想越气", "钻牛角尖"],
+    "emotions": ["愤怒", "焦虑", "悲伤"], "mode_fit": ["沉静之镜", "棒喝之师"],
+    "sensitivity": "low", "verified_by": "Enchiridion §5；中译待核定权威版本"
+  },
+  {
+    "id": "stoic-epictetus-ench01-001",
+    "school": "斯多葛", "source": "《爱比克泰德手册·第一章》", "author": "爱比克泰德", "translator": "（译者待核定）",
+    "original": "有些事在我们能力之内，有些事不在。",
+    "paraphrase": "分清什么是你能掌控的（你的判断与行动），什么是你掌控不了的（别人、结果、外境）——烦恼多源于想控制不能控制的。",
+    "themes": ["接纳", "顺应", "自由"], "life_situations": ["想掌控一切", "为结果焦虑", "在意别人评价"],
+    "emotions": ["焦虑", "恐惧"], "mode_fit": ["沉静之镜"],
+    "sensitivity": "low", "verified_by": "Enchiridion §1；中译待核定权威版本"
+  },
+  {
+    "id": "stoic-aurelius-med04-001",
+    "school": "斯多葛", "source": "《沉思录·卷四》", "author": "马可·奥勒留", "translator": "何怀宏",
+    "original": "你拥有支配自己心灵的力量，而不是支配外在的事件。认识到这一点，你便能找到力量。",
+    "paraphrase": "你管不了外界发生什么，但永远管得住自己的内心如何回应——力量正来自这份认清。",
+    "themes": ["自我", "接纳", "责任"], "life_situations": ["被外界打乱", "无力感", "怨环境"],
+    "emotions": ["无力感", "愤怒", "焦虑"], "mode_fit": ["沉静之镜", "棒喝之师"],
+    "sensitivity": "low", "verified_by": "《沉思录》卷四，何怀宏译（出版译本，建议核对具体句段）"
+  },
+  {
+    "id": "stoic-aurelius-med02-001",
+    "school": "斯多葛", "source": "《沉思录·卷二》", "author": "马可·奥勒留", "translator": "何怀宏",
+    "original": "你随时可以退隐于自己的心灵。",
+    "paraphrase": "不必远走他乡寻清静，任何时候你都能退回内心，那里就有最安宁的归处。",
+    "themes": ["当下", "孤独", "接纳"], "life_situations": ["心很乱", "想逃离", "找不到安宁"],
+    "emotions": ["焦虑", "倦怠", "孤独"], "mode_fit": ["慰藉之茶", "沉静之镜"],
+    "sensitivity": "low", "verified_by": "《沉思录》卷二，何怀宏译（建议核对具体句段）"
+  },
+  {
+    "id": "stoic-seneca-brevitate-001",
+    "school": "斯多葛", "source": "《论生命之短暂》", "author": "塞涅卡", "translator": "（译者待核定）",
+    "original": "我们并非拥有的时间太短，而是浪费的太多。",
+    "paraphrase": "人生不是太短，而是我们把大量时间耗在了无谓的事上，才显得不够用。",
+    "themes": ["时间", "意义", "知足"], "life_situations": ["觉得时间不够", "虚度光阴的愧疚", "忙却空虚"],
+    "emotions": ["焦虑", "空虚", "羞耻"], "mode_fit": ["棒喝之师", "沉静之镜"],
+    "sensitivity": "low", "verified_by": "De Brevitate Vitae；中译待核定权威版本"
+  }
+]

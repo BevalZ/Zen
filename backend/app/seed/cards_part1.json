@@ -1,0 +1,74 @@
+[
+  {
+    "id": "zhuangzi-renjianshi-001",
+    "school": "道家", "source": "《庄子·人间世》", "author": "庄子", "translator": null,
+    "original": "无听之以耳而听之以心，无听之以心而听之以气。",
+    "paraphrase": "不要只用耳朵去听，要用心去领会；也不要止于用心，要让自己空明如气，去与万物相通。",
+    "themes": ["当下", "接纳", "自我"], "life_situations": ["静不下来", "想太多", "听不进别人的话"],
+    "emotions": ["焦虑", "迷茫"], "mode_fit": ["沉静之镜", "慰藉之茶"],
+    "sensitivity": "low", "verified_by": "《庄子·人间世》通行本"
+  },
+  {
+    "id": "zhuangzi-xiaoyaoyou-001",
+    "school": "道家", "source": "《庄子·逍遥游》", "author": "庄子", "translator": null,
+    "original": "乘天地之正，而御六气之辩，以游无穷者，彼且恶乎待哉。",
+    "paraphrase": "顺应天地的本然、驾驭阴阳风雨的变化，遨游于无穷之境的人，又何须依赖什么外物呢。",
+    "themes": ["自由", "顺应", "执着与放下"], "life_situations": ["被困住", "想逃离现状", "对掌控的执念"],
+    "emotions": ["束缚感", "倦怠", "焦虑"], "mode_fit": ["沉静之镜", "棒喝之师"],
+    "sensitivity": "low", "verified_by": "《庄子·逍遥游》通行本"
+  },
+  {
+    "id": "zhuangzi-qiwulun-001",
+    "school": "道家", "source": "《庄子·齐物论》", "author": "庄子", "translator": null,
+    "original": "其寐也魂交，其觉也形开，与接为构，日以心斗。",
+    "paraphrase": "睡时精神交错不宁，醒来形体便不得安歇，整日与外物纠缠，心思日日争斗不息。",
+    "themes": ["当下", "欲望", "苦难"], "life_situations": ["觉得很累", "做什么都没意思", "停不下来"],
+    "emotions": ["倦怠", "空虚"], "mode_fit": ["沉静之镜"],
+    "sensitivity": "low", "verified_by": "《庄子·齐物论》通行本"
+  },
+  {
+    "id": "laozi-ch08-001",
+    "school": "道家", "source": "《道德经·第八章》", "author": "老子", "translator": null,
+    "original": "上善若水。水善利万物而不争，处众人之所恶，故几于道。",
+    "paraphrase": "最高的善像水一样：润泽万物却不与之相争，安处于众人厌弃的低下之地，所以最接近道。",
+    "themes": ["顺应", "知足", "关系"], "life_situations": ["争强好胜后疲惫", "和人比较", "不甘示弱"],
+    "emotions": ["不甘", "焦虑"], "mode_fit": ["沉静之镜", "慰藉之茶"],
+    "sensitivity": "low", "verified_by": "《道德经》王弼本"
+  },
+  {
+    "id": "laozi-ch33-001",
+    "school": "道家", "source": "《道德经·第三十三章》", "author": "老子", "translator": null,
+    "original": "知人者智，自知者明。胜人者有力，自胜者强。",
+    "paraphrase": "了解别人是智慧，认识自己才是清明；战胜别人是有力，战胜自己才算刚强。",
+    "themes": ["自我", "责任"], "life_situations": ["总想赢过别人", "看不清自己", "自我怀疑"],
+    "emotions": ["不甘", "迷茫"], "mode_fit": ["棒喝之师", "沉静之镜"],
+    "sensitivity": "low", "verified_by": "《道德经》王弼本"
+  },
+  {
+    "id": "laozi-ch44-001",
+    "school": "道家", "source": "《道德经·第四十四章》", "author": "老子", "translator": null,
+    "original": "知足不辱，知止不殆，可以长久。",
+    "paraphrase": "懂得满足就不会招致屈辱，懂得适可而止就不会陷入危险，这样才能长久。",
+    "themes": ["知足", "欲望", "执着与放下"], "life_situations": ["永远不满足", "想要更多", "得到了还焦虑"],
+    "emotions": ["焦虑", "空虚"], "mode_fit": ["沉静之镜", "慰藉之茶"],
+    "sensitivity": "low", "verified_by": "《道德经》王弼本"
+  },
+  {
+    "id": "tanjing-dinghui-001",
+    "school": "禅宗", "source": "《六祖坛经·般若品》", "author": "惠能", "translator": null,
+    "original": "菩提本无树，明镜亦非台。本来无一物，何处惹尘埃。",
+    "paraphrase": "觉悟本不是一棵可执取的树，清净心也非一座可安放的台。本来就空无一物，又哪里会沾染尘埃呢。",
+    "themes": ["执着与放下", "虚无", "自我"], "life_situations": ["放不下", "钻牛角尖", "被往事缠绕"],
+    "emotions": ["焦虑", "羞耻"], "mode_fit": ["棒喝之师"],
+    "sensitivity": "low", "verified_by": "《六祖坛经》宗宝本"
+  },
+  {
+    "id": "tanjing-fengfan-001",
+    "school": "禅宗", "source": "《六祖坛经·行由品》", "author": "惠能", "translator": null,
+    "original": "不是风动，不是幡动，仁者心动。",
+    "paraphrase": "争论的不是风在动还是幡在动，真正在动的，是你们自己的心。",
+    "themes": ["当下", "自我", "接纳"], "life_situations": ["被外界牵动情绪", "纠结对错", "心烦意乱"],
+    "emotions": ["愤怒", "焦虑"], "mode_fit": ["棒喝之师", "沉静之镜"],
+    "sensitivity": "low", "verified_by": "《六祖坛经》宗宝本"
+  }
+]
